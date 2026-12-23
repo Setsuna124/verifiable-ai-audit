@@ -4,6 +4,7 @@ __pycache__/
 *.egg-info/
 .venv/
 .pydeps/
+.deps/
 .tmp/
 .pytest_cache/
 .coverage
@@ -24,3 +25,4 @@ make_plan_docx.py
 Thumbs.db
 .idea/
 .vscode/
+audit_project/results/.mplconfig/

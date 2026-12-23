@@ -1,0 +1,44 @@
+[
+  {
+    "ablation": "no_model_binding",
+    "target_scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "accepted"
+  },
+  {
+    "ablation": "no_unique_ids",
+    "target_scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "accepted"
+  },
+  {
+    "ablation": "no_scope_check",
+    "target_scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "accepted"
+  },
+  {
+    "ablation": "no_version_validity",
+    "target_scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "accepted"
+  },
+  {
+    "ablation": "no_role_enforcement",
+    "target_scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted"
+  },
+  {
+    "ablation": "no_state_machine",
+    "target_scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "accepted"
+  },
+  {
+    "ablation": "no_governance_endorsement",
+    "target_scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted"
+  }
+]

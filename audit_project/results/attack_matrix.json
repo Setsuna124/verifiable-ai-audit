@@ -1,0 +1,4622 @@
+[
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": false,
+    "detail": "model_root_mismatch",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "model_version_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "replay_old_proof",
+    "accepted_bad": false,
+    "detail": "verification_already_exists",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "replay_old_proof",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": false,
+    "detail": "evidence_already_submitted",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "duplicate_evidence_id",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "scope_mismatch",
+    "accepted_bad": false,
+    "detail": "evidence_scope_not_covering_claim",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "scope_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": false,
+    "detail": "unauthorized_role",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "unauthorized_verifier",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "revoked_version",
+    "accepted_bad": false,
+    "detail": "model_not_active",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "revoked_version",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": false,
+    "detail": "offchain_digest_mismatch",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "evidence_digest_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "skipped_state",
+    "accepted_bad": false,
+    "detail": "request_or_evidence_not_found",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "skipped_state",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": false,
+    "detail": "invalid_state_for_verification",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "state_reversal_after_reject",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "accepted",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": false,
+    "detail": "missing_required_endorsement",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "missing_governance_endorsement",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 0
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 1
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 2
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 3
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 4
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 5
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 6
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 7
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 8
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 9
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 10
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 11
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 12
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 13
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 14
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 15
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 16
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 17
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 18
+  },
+  {
+    "policy": "B1_central",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 19
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 0
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 1
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 2
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 3
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 4
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 5
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 6
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 7
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 8
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 9
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 10
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 11
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 12
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 13
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 14
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 15
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 16
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 17
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 18
+  },
+  {
+    "policy": "B2_full",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": false,
+    "detail": "output_commitment_mismatch",
+    "repeat": 19
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 0
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 1
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 2
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 3
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 4
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 5
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 6
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 7
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 8
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 9
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 10
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 11
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 12
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 13
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 14
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 15
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 16
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 17
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 18
+  },
+  {
+    "policy": "B0_hash_only",
+    "scenario": "output_commitment_mismatch",
+    "accepted_bad": true,
+    "detail": "hash_only_accepts_signed_record_without_policy",
+    "repeat": 19
+  }
+]
