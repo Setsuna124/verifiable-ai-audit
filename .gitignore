@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pydeps/
+.tmp/
+.pytest_cache/
+.coverage
+
+# Local-only artifacts (large dependencies, raw extracts, permission repair records)
+acl-repair/
+source_extract.txt
+make_plan_docx.py
+
+# Secrets / local environment
+.env
+.env.*
+*.key
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
